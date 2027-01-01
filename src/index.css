@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: "Inter Variable", Inter, Arial, sans-serif;
+  background: #ffffff;
+  color: #071525;
+}
+
+h1,
+h2,
+h3,
+h4,
+.logo {
+  font-family: "Space Grotesk Variable", "Space Grotesk", sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
