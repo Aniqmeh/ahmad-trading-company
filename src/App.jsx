@@ -246,7 +246,7 @@ function App() {
     setFormStatus({ type: "sending", message: "Sending your message..." });
 
     try {
-      const response = await fetch("https://formspree.io/f/xvkrdlnn", {
+      const response = await fetch("https://formspree.io/f/mnpvrrld", {
         method: "POST",
         body: formData,
         headers: { Accept: "application/json" },
@@ -599,44 +599,6 @@ function App() {
           </div>
 
           <div className="contact-container">
-            <div className="contact-info">
-              <h3>Get in Touch</h3>
-              <p>
-                Connect with Ahmad Trading Company for reliable oil tanker sealing
-                solutions and business enquiries.
-              </p>
-
-              <div className="contact-item">
-                <div className="contact-icon">☎</div>
-                <div>
-                  <h4>Phone</h4>
-                  <p>
-                    <a href="tel:+923319620823">+92 331 9620823</a>
-                  </p>
-                </div>
-              </div>
-
-              <div className="contact-item">
-                <div className="contact-icon">✉</div>
-                <div>
-                  <h4>Email</h4>
-                  <p>
-                    <a href="mailto:asimmehmood765@gmail.com">
-                      asimmehmood765@gmail.com
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-              <div className="contact-item">
-                <div className="contact-icon">⌖</div>
-                <div>
-                  <h4>Location</h4>
-                  <p>Lahore, Pakistan</p>
-                </div>
-              </div>
-            </div>
-
             <form className="contact-form" onSubmit={handleSubmit}>
               <h3>Send Us a Message</h3>
 
